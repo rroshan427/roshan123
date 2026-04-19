@@ -1,0 +1,22 @@
+[
+  {"id":1,"name":"Margherita Pizza","price":199.00,"category":"Pizza"},
+  {"id":2,"name":"Pepperoni Pizza","price":249.00,"category":"Pizza"},
+  {"id":3,"name":"Veggie Burger","price":149.00,"category":"Burgers"},
+  {"id":4,"name":"Chicken Burger","price":169.00,"category":"Burgers"},
+  {"id":5,"name":"French Fries","price":79.00,"category":"Sides"},
+  {"id":6,"name":"Greek Salad","price":129.00,"category":"Salads"},
+  {"id":7,"name":"Pasta Alfredo","price":189.00,"category":"Pasta"},
+  {"id":8,"name":"Pasta Arrabiata","price":179.00,"category":"Pasta"},
+  {"id":9,"name":"Grilled Sandwich","price":119.00,"category":"Sandwiches"},
+  {"id":10,"name":"Paneer Tikka","price":209.00,"category":"Main"},
+  {"id":11,"name":"Butter Chicken","price":259.00,"category":"Main"},
+  {"id":12,"name":"Veg Biryani","price":159.00,"category":"Rice"},
+  {"id":13,"name":"Chicken Biryani","price":219.00,"category":"Rice"},
+  {"id":14,"name":"Masala Dosa","price":99.00,"category":"South Indian"},
+  {"id":15,"name":"Idli Sambhar","price":69.00,"category":"South Indian"},
+  {"id":16,"name":"Chocolate Brownie","price":89.00,"category":"Dessert"},
+  {"id":17,"name":"Gulab Jamun","price":59.00,"category":"Dessert"},
+  {"id":18,"name":"Lemonade","price":49.00,"category":"Drinks"},
+  {"id":19,"name":"Masala Chai","price":39.00,"category":"Drinks"},
+  {"id":20,"name":"Cold Coffee","price":99.00,"category":"Drinks"}
+]

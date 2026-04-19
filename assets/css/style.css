@@ -1,0 +1,5 @@
+/* Minimal styles for scaffold */
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;display:flex}
+.sidebar{width:200px;background:#2c3e50;color:#fff;min-height:100vh;padding:1rem}
+.sidebar a{color:#fff;display:block;margin:0.5rem 0;text-decoration:none}
+.main{flex:1;padding:1rem}

@@ -1,0 +1,6 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) session_start();
+if (empty($_SESSION['is_admin'])) {
+    header('Location: /restaurant-system/admin/login.php');
+    exit;
+}
