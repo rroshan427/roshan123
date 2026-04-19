@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Dependency directories
+vendor/
+node_modules/
+
+# Composer
+composer.lock
+
+# Archives and temp
+*.zip
+phpqrcode.zip
+phpqrcode_tmp/
+
+# Local env
+.env
+.env.local
+
+# Data storage (keep menu.json tracked, but ignore generated KOTs)
+/data/kot/
+
+# Logs
+*.log
+
+# Other
+*.sqlite
+
